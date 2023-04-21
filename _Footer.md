@@ -1,1 +1,1 @@
-2023 (c) DNSer by Pencil. All Rights Reserved.
+2023 © DNSer by Pencil. All Rights Reserved.
