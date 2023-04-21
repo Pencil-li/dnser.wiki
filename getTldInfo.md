@@ -1,0 +1,1 @@
+This function returns an array of TLDs of the specified type.
